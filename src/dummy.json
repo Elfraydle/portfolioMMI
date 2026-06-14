@@ -1,0 +1,867 @@
+{
+  "about": {
+    "name": "Bilel KEMIMECH",
+    "title": "Developpeur Web & Mobile",
+    "subTitle": "Je developpe site web, interfaces utilisateurs et applications mobiles.",
+    "description": "Actuellement en 3ème année de BUT MMI, je mets à profit mon parcours académique pour affiner mon approche du développement web. Je me définis comme une personne qui apprend rapidement et un collaborateur à l'écoute, ce qui me permet d'interagir efficacement avec les clients pour traduire leurs besoins en solutions fonctionnelles. Mon objectif est de m'investir dans la création de site web et d'applications mobile intuitives qui apportent une réponse concrète et efficace aux enjeux de demain.",
+    "quote": "Live the Life as you want",
+    "address": "Toulon, France",
+    "phoneNumber": "+33 7 67 22 08 54",
+    "avatar": {
+      "public_id": "avatar",
+      "url": "/bilel.jpg"
+    }
+  },
+  "email": "bilel.kemimech@gmail.com",
+  "timeline": [
+    {
+      "company_name": "",
+      "summary": "Création d'expériences digitales complètes sur mesure. Je conçois et développe des applications web et mobiles en maîtrisant les écosystèmes modernes (tels que React, Laravel ou Node.js). Mon objectif : transformer des idées complexes en produits digitaux performants, sécurisés et parfaitement adaptés aux besoins finaux des utilisateurs.",
+      "sequence": 3,
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2026-05-23T00:00:00.000Z",
+      "jobTitle": "Developpeur web & mobile",
+      "jobLocation": "",
+      "bulletPoints": [],
+      "forEducation": true,
+      "enabled": true,
+      "_id": "65f1fe900556c3f887e9db94",
+      "duration": "2024 - Aujourd'hui"
+    },
+    {
+      "company_name": "",
+      "summary": "Créateur et développeur principal de Glou, une application mobile iOS intuitive destinée à la gestion quotidienne des repas et à la planification de recettes. Ce projet entrepreneurial couvre l'ensemble du cycle de vie du produit, de la conception technique et l'expérience utilisateur (UX/UI) jusqu'au déploiement prévu sur l'App Store.",
+      "sequence": 2,
+      "startDate": "2025-12-01T00:00:00.000Z",
+      "endDate": "2026-05-23T00:00:00.000Z",
+      "jobTitle": "Fondateur de Glou",
+      "jobLocation": "",
+      "bulletPoints": [],
+      "forEducation": true,
+      "enabled": true,
+      "_id": "65f1fdef0556c3f887e9da44",
+      "duration": "Décembre 2025 - Aujourd'hui"
+    },
+    {
+      "company_name": "",
+      "summary": "Co-fondateur de Grenadine, une agence multimédia spécialisée dans le développement web, le SEO et la création d'identités numériques. Notre mission est d'accompagner les acteurs locaux et les petites entreprises pour les sortir de l'invisibilité digitale, en leur offrant une présence en ligne sur-mesure, moderne et performante.",
+      "sequence": 1,
+      "startDate": "2025-08-01T00:00:00.000Z",
+      "endDate": "2026-05-23T00:00:00.000Z",
+      "jobTitle": "Cofondateur Grenadine",
+      "jobLocation": "",
+      "bulletPoints": [],
+      "forEducation": true,
+      "enabled": true,
+      "_id": "65b3e93feb20546ae6d46369",
+      "duration": "Août 2025 - Aujourd'hui"
+    }
+  ],
+  "skills": [
+    {
+      "enabled": true,
+      "name": "C++",
+      "sequence": 17,
+      "percentage": 87,
+      "image": {
+        "public_id": "1706288734207-4rlz3m",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706288734207-4rlz3m",
+        "_id": "65b3e661b48589dfcae187f8"
+      },
+      "_id": "65b3e661b48589dfcae187f7"
+    },
+    {
+      "enabled": true,
+      "name": "Python",
+      "sequence": 16,
+      "percentage": 86,
+      "image": {
+        "public_id": "1706288708710-nrq74s",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706288708710-nrq74s",
+        "_id": "65b3e645b48589dfcae187a3"
+      },
+      "_id": "65b3e645b48589dfcae187a2"
+    },
+    {
+      "enabled": true,
+      "name": "Docker",
+      "sequence": 16,
+      "percentage": 85,
+      "image": {
+        "public_id": "1706287155946-z2oybb",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706287155946-z2oybb",
+        "_id": "65b3e034b48589dfcae182ce"
+      },
+      "_id": "65b3e034b48589dfcae182cd"
+    },
+    {
+      "enabled": true,
+      "name": "Figma",
+      "sequence": 15,
+      "percentage": 95,
+      "image": {
+        "public_id": "1706287138776-slfc3e",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706287138776-slfc3e",
+        "_id": "65b3e023b48589dfcae18289"
+      },
+      "_id": "65b3e023b48589dfcae18288"
+    },
+    {
+      "enabled": true,
+      "name": "TypeScript",
+      "sequence": 6,
+      "percentage": 90,
+      "image": {
+        "public_id": "1706287104739-pm8en",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706287104739-pm8en",
+        "_id": "65b3e001b48589dfcae18246"
+      },
+      "_id": "65b3e001b48589dfcae18245"
+    },
+    {
+      "enabled": true,
+      "name": "Node.js",
+      "sequence": 7,
+      "percentage": 92,
+      "image": {
+        "public_id": "1706286990341-tznh4",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286990341-tznh4",
+        "_id": "65b3df8fb48589dfcae18205"
+      },
+      "_id": "65b3df8fb48589dfcae18204"
+    },
+    {
+      "enabled": true,
+      "name": "MongoDB",
+      "sequence": 13,
+      "percentage": 70,
+      "image": {
+        "public_id": "1706286966065-p2yrx9",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286966065-p2yrx9",
+        "_id": "65b3df76b48589dfcae181c6"
+      },
+      "_id": "65b3df76b48589dfcae181c5"
+    },
+    {
+      "enabled": true,
+      "name": "Three.js",
+      "sequence": 9,
+      "percentage": 70,
+      "image": {
+        "public_id": "1706286941212-chpzl",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286941212-chpzl",
+        "_id": "65b3df5db48589dfcae18189"
+      },
+      "_id": "65b3df5db48589dfcae18188"
+    },
+    {
+      "enabled": true,
+      "name": "Javascript",
+      "sequence": 3,
+      "percentage": 95,
+      "image": {
+        "public_id": "1706288679775-y4qwn3",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706288679775-y4qwn3",
+        "_id": "65b3e628b48589dfcae18750"
+      },
+      "_id": "65b3df24b48589dfcae18114"
+    },
+    {
+      "enabled": true,
+      "name": "Git",
+      "sequence": 12,
+      "percentage": 95,
+      "image": {
+        "public_id": "1706286842731-r0eyn",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286842731-r0eyn",
+        "_id": "65b3defbb48589dfcae180de"
+      },
+      "_id": "65b3defbb48589dfcae180dd"
+    },
+    {
+      "enabled": true,
+      "name": "Github",
+      "sequence": 11,
+      "percentage": 95,
+      "image": {
+        "public_id": "1706286821409-21cuqs",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286821409-21cuqs",
+        "_id": "65b3dee5b48589dfcae180a9"
+      },
+      "_id": "65b3dee5b48589dfcae180a8"
+    },
+    {
+      "enabled": true,
+      "name": "Vercel",
+      "sequence": 7,
+      "percentage": 90,
+      "image": {
+        "public_id": "1706286729467-rbblgb",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286729467-rbblgb",
+        "_id": "65b3de89b48589dfcae18016"
+      },
+      "_id": "65b3de89b48589dfcae18015"
+    },
+    {
+      "enabled": true,
+      "name": "Next.js",
+      "sequence": 6,
+      "percentage": 90,
+      "image": {
+        "public_id": "1706286682511-rgp96r",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286682511-rgp96r",
+        "_id": "65b3de5bb48589dfcae17fe9"
+      },
+      "_id": "65b3de5bb48589dfcae17fe8"
+    },
+    {
+      "enabled": true,
+      "name": "React",
+      "sequence": 5,
+      "percentage": 90,
+      "image": {
+        "public_id": "1706291833080-0loo09",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706291833080-0loo09",
+        "_id": "65b3f27aeb20546ae6d49e76"
+      },
+      "_id": "65b3de41b48589dfcae17fbd"
+    },
+    {
+      "enabled": true,
+      "name": "Tailwind",
+      "sequence": 4,
+      "percentage": 99,
+      "image": {
+        "public_id": "1706286616701-2jka3q",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286616701-2jka3q",
+        "_id": "65b3de19b48589dfcae17f95"
+      },
+      "_id": "65b3de19b48589dfcae17f94"
+    },
+    {
+      "enabled": true,
+      "name": "CSS",
+      "sequence": 2,
+      "percentage": 97,
+      "image": {
+        "public_id": "1706286273084-romle",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286273084-romle"
+      },
+      "_id": "65b3dcc1b48589dfcae17e4d"
+    },
+    {
+      "name": "HTML",
+      "sequence": 1,
+      "percentage": 98,
+      "image": {
+        "public_id": "1706286058630-v3ax0a",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1706286058630-v3ax0a"
+      },
+      "_id": "65b3dbeba5c8d2db7b6164bc",
+      "enabled": true
+    }
+  ],
+  "projects": [
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Dossier de sponsoring Porquerolles",
+      "sequence": 14,
+      "image": {
+        "public_id": "dossiersponsoringporquerolles",
+        "url": "/dossiersponsoringporquerolles.png"
+      },
+      "description": "Au cours du second semestre à l’IUT, j'ai réalisé en groupe un dossier de sponsoring sur le festival de Porquerolles. Ce projet visait à valider les compétences AC11.01 et AC11.05.",
+      "mission": "Ma mission a consisté à analyser la stratégie des partenaires du festival, en examinant comment leurs activités s'articulent avec les enjeux environnementaux et écologiques portés par l'événement.",
+      "demarche": "Ma démarche a reposé sur une étude du paysage économique et communicationnel des sponsors pour vérifier leur cohérence avec l'image du festival et les attentes culturelles du public visé.",
+      "bilan": "Le bilan de ce travail montre une capacité à décortiquer les relations entre une organisation et son environnement médiatique.",
+      "analyseCritique": "Cette analyse critique souligne l'importance du \"storytelling\" écologique dans les partenariats actuels, tout en validant la méthode de segmentation des cibles appliquée à un événement culturel réel.",
+      "validationACList": [
+        {
+          "ac": "AC11.01",
+          "desc": "Présenter une organisation, ses activités et son environnement (économique, sociologique, culturel, juridique, technologique, communicationnel et médiatique)"
+        },
+        {
+          "ac": "AC11.05",
+          "desc": "Identifier les cibles (critères socio-économiques, démographiques, géographiques, culturels ...)"
+        }
+      ],
+      "techStack": ["Comprendre", "BUT1"],
+      "_id": "65b3d9c8d017f6b49c778ca7",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Audit de la communication de Burger King",
+      "sequence": 15,
+      "image": {
+        "public_id": "burgerking",
+        "url": "/burgerking.webp"
+      },
+      "modalImageUrl": "/rsz_auditcombk.jpg",
+      "description": "Dans le cadre du premier semestre à l’IUT, j’ai participé à un projet collectif portant sur l’audit de la communication numérique de Burger King. Ce travail m’a permis de mobiliser les compétences AC11.04 et AC11.05 à travers une analyse des formes médiatiques et une identification des cibles socio-démographiques.",
+      "mission": "Ma mission spécifique a consisté à traiter les données de communication de la marque pour en extraire des tendances exploitables.",
+      "demarche": "Ma démarche s'est concentrée sur le lien entre les choix sémiotiques de l'enseigne et les segments d'audience visés.",
+      "bilan": "Sur le plan critique, cet exercice a mis en évidence les mécanismes publicitaires d'une grande enseigne et la nécessité d'une approche rigoureuse pour segmenter des publics variés.",
+      "analyseCritique": "Ce bilan atteste d'une capacité à auditer une stratégie digitale de manière objective et structurée, conformément aux attentes académiques.",
+      "validationACList": [
+        {
+          "ac": "AC11.04",
+          "desc": "Analyser des formes médiatiques et leur sémiotique"
+        },
+        {
+          "ac": "AC11.05",
+          "desc": "Identifier les cibles (critères socio-économiques, démographiques, géographiques, culturels ...)"
+        }
+      ],
+      "techStack": ["Comprendre", "BUT1"],
+      "_id": "65b3d99dd017f6b49c778c86",
+      "enabled": true
+    },
+
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Deck Bicycle",
+      "sequence": 12,
+      "image": {
+        "public_id": "mockup_packaging",
+        "url": "/MOCKUP PACKAGING.png"
+      },
+      "description": "Au second semestre, j'ai réalisé seul un projet de création d'un deck de cartes Bicycle sur le thème de Fortnite visant à valider les compétences AC13.03. L'objectif était de concevoir un produit dérivé capable d'élargir l'audience de la marque en s'appuyant sur une licence forte du jeu vidéo.",
+      "demarche": "Pour ce faire, ma démarche a consisté à retravailler l'identité visuelle de Bicycle en y intégrant les codes graphiques du jeu, tout en veillant à la cohérence de l'ensemble.",
+      "bilan": "Ce projet a été plus stimulant que les autres car il portait sur un thème qui m'intéresse particulièrement, ce qui a facilité l'investissement dans la conception.",
+      "analyseCritique": "Le bilan est positif : la réalisation de ce deck m'a permis de gérer un projet de A à Z et de démontrer qu'il est possible de concilier des contraintes de marque avec un univers spécifique pour répondre à un objectif de notoriété.",
+      "validationACList": [
+        {
+          "ac": "AC13.03",
+          "desc": "Créer, composer et retoucher des visuels"
+        }
+      ],
+      "extraImages": [
+        "/MOCKUP PACK + CARD.png",
+        "/MOCKUP CARD AND BACKCARD.png",
+        "/MOCKUP 2 CARDS.png"
+      ],
+      "techStack": ["Exprimer", "BUT1"],
+      "_id": "65b3d969d017f6b49c778c4a",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "VoyageVirtuoso",
+      "sequence": 11,
+      "image": {
+        "public_id": "voyagevirtuoso",
+        "url": "/voyagevirtuoso.png"
+      },
+      "description": "Dans le cadre d'une SAE au premier semestre, j'ai participé à la conception de VoyageVirtuoso, une application mobile visant à relancer le secteur du voyage après la pandémie. Ce projet m'a permis de travailler sur l'apprentissage critique AC12.02, à savoir la construction d'une proposition de valeur pour un service numérique.",
+      "mission": "Au sein d'un groupe de 3 autres élevés, ma mission spécifique a consisté à définir les objectifs stratégiques et à identifier les cibles prioritaires de l'application.",
+      "demarche": "Ma démarche a reposé sur l'analyse des nouveaux besoins des voyageurs (économies, fiabilité des avis, aspect communautaire) pour structurer un service cohérent.",
+      "bilan": "Le bilan de ce travail montre une capacité à segmenter un marché post-crise et à formaliser une offre répondant à des attentes précises.",
+      "analyseCritique": "Sur un plan critique, l'exercice a permis de comprendre comment transformer des besoins utilisateurs variés en fonctionnalités concrètes, tout en respectant les exigences d'un projet de groupe académique.",
+      "validationACList": [
+        {
+          "ac": "AC12.02",
+          "desc": "Construire la proposition de valeur d’un produit ou d’un service"
+        }
+      ],
+      "extraImages": [
+        "/voyagevirtuoso2.png",
+        "/voyagevirtuoso3.png",
+        "/Voyagevirtuoso4.png"
+      ],
+      "techStack": ["Concevoir", "BUT1"],
+      "_id": "65b3d95dd017f6b49c778c2f",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "WordPress Brigitte",
+      "sequence": 10,
+      "image": {
+        "public_id": "wordpressbrigitte",
+        "url": "/wordpressbrigitte.png"
+      },
+      "description": "Au cours du premier semestre à l'IUT, j'ai réalisé un projet individuel consistant à développer un site web WordPress à partir de maquettes Figma. Ce travail visait à valider la compétence AC14.06 (et connexes), portant sur le déploiement et la personnalisation d'une application Web via un CMS.",
+      "demarche": "Ma démarche a consisté à traduire un design statique en une plateforme interactive fonctionnelle, en veillant à la fidélité visuelle tout en exploitant les fonctionnalités de gestion de contenu de l'outil. L'enjeu technique résidait dans l'adaptation des structures graphiques aux contraintes de WordPress pour garantir une expérience utilisateur fluide.",
+      "bilan": "Le bilan de ce projet confirme ma capacité à assurer la transition entre la phase de conception graphique et la mise en production technique.",
+      "analyseCritique": "Sur un plan critique, l'exercice a permis de mesurer l'importance d'une préparation rigoureuse sur Figma pour faciliter le développement et l'intégration des éléments sous le CMS.",
+      "validationACList": [
+        {
+          "ac": "AC14.04",
+          "desc": "Mettre en ligne une application Web en utilisant une solution d’hébergement standard"
+        },
+        {
+          "ac": "AC14.02",
+          "desc": "Produire des pages Web fluides incluant un balisage sémantique efficace et des interactions simples"
+        },
+        {
+          "ac": "AC14.01",
+          "desc": "Exploiter de manière autonome un environnement de développement efficace et productif"
+        }
+      ],
+      "extraImages": [
+        "/brigitte3.png",
+        "/brigitte2.png"
+      ],
+      "techStack": ["Développer", "BUT1"],
+      "_id": "65b3d952d017f6b49c778c16",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "SpidOCom",
+      "sequence": 9,
+      "image": {
+        "public_id": "spidocom",
+        "url": "/spidocom.png"
+      },
+      "description": "Réalisé en SAE au second semestre, ce projet valide les compétences techniques AC14.01 (environnement de développement), AC14.02 (balisage sémantique et pages fluides) et AC14.04 (mise en ligne et hébergement). Il s'agit du site web vitrine de l'agence SpidOCom, une plateforme interactive conçue pour présenter les services et l'identité d'une agence de communication. Le projet a été mené de manière individuelle à l'IUT, faisant suite à la création conceptuelle de l'agence SpidOCom pour concrétiser son existence numérique.",
+      "demarche": "Ma démarche a consisté à configurer un environnement de développement productif pour coder l'interface du site. J'ai veillé à utiliser un balisage sémantique rigoureux pour assurer une structure de page efficace, avant de procéder au déploiement final sur une solution d'hébergement standard pour rendre le site accessible en ligne.",
+      "bilan": "Ce travail confirme ma capacité à gérer seul la chaîne de production technique d'un site web, de l'intégration au déploiement.",
+      "analyseCritique": "L'analyse critique de l'exercice montre que la maîtrise de l'hébergement et du balisage est essentielle pour transformer un projet graphique en un outil de communication fonctionnel et pro.",
+      "validationACList": [
+        {
+          "ac": "AC14.06",
+          "desc": "Déployer et personnaliser une application Web en utilisant un CMS ou un framework MVC"
+        }
+      ],
+      "extraImages": [
+        "/spidocomcontact.png",
+        "/spidocomekip.png"
+      ],
+      "techStack": ["Développer", "BUT1"],
+      "_id": "65b3d943d017f6b49c778bff",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Mii Chiling",
+      "sequence": 8,
+      "image": {
+        "public_id": "landing_page",
+        "url": "/LANDING PAGE.png"
+      },
+      "description": "Dans le cadre de la SAÉ du semestre 3, j’ai réalisé en binôme une maquette interactive Figma pour un site de restauration en click & collect et livraison, visant à valider l’AC21.05 (Cartographier les expériences utilisateur). Cette trace prend la forme d'un prototype haute fidélité accompagné de documents d'analyse UX, tels qu'une carte d'empathie et un schéma de parcours client. Le projet exigeait de concevoir une interface capable de gérer la double contrainte du retrait en magasin et de la livraison à domicile, nécessitant une hiérarchisation rigoureuse de l'information pour ne pas perdre l'utilisateur.",
+      "demarche": "Ma démarche a consisté à identifier en amont les points de contact et les zones de friction via une cartographie précise de l'expérience utilisateur, me permettant ensuite de designer une interface où chaque interaction répond à un besoin spécifique identifié lors de la phase d'empathie.",
+      "bilan": "Ce travail dresse un bilan positif sur ma maîtrise des outils de conception et de réflexion stratégique.",
+      "analyseCritique": "Une phase de tests utilisateurs plus poussée aurait permis de valider encore plus concrètement les choix ergonomiques effectués.",
+      "validationACList": [
+        {
+          "ac": "AC21.05",
+          "desc": "Cartographier les expériences utilisateur : points de contact, points de friction et de satisfaction, carte d'empathie"
+        }
+      ],
+      "extraImages": [
+        "/PANIER.png",
+        "/CUSTOMISABLE.png"
+      ],
+      "techStack": ["Comprendre", "BUT2"],
+      "_id": "65b3d938d017f6b49c778bea",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Audit de sites web",
+      "sequence": 7,
+      "image": {
+        "public_id": "gentel",
+        "url": "/gentel.png"
+      },
+      "description": "Ce projet, réalisé en duo lors du semestre 3 en SAÉ, visait l'acquisition de l'AC21.02 : Auditer un site web, une marque ou un service, en termes de trafic et de référencement. La trace est un rapport d'audit technique et sémantique détaillé, portant sur l'analyse comparative de trois sites web distincts : troglodytedesgoupillieres.fr, bistrotlepicier.com et gentel.fr. Dans un contexte d'optimisation de la visibilité en ligne, l'enjeu était d'évaluer la santé technique et la performance SEO de ces plateformes pour identifier leurs marges de progression face à la concurrence.",
+      "demarche": "Ma démarche a reposé sur une méthode d'analyse rigoureuse : j'ai utilisé l'outil SEO Quake pour extraire les données techniques, puis j'ai vérifié manuellement la structure sémantique (balisage HTML) et la compatibilité mobile, tout en évaluant la pertinence de la stratégie de mots-clés employée.",
+      "bilan": "Le bilan de cet exercice est très formateur, car il m'a permis de comprendre l'impact direct du code sur le positionnement Google.",
+      "analyseCritique": "Toutefois, l'analyse critique de ma production suggère qu'une étude plus approfondie du profil de \"backlinks\" (liens entrants) aurait complété l'audit pour une vision SEO vraiment exhaustive.",
+      "validationACList": [
+        {
+          "ac": "AC21.02",
+          "desc": "Auditer un site web, une marque ou un service, en termes de trafic et de référencement"
+        }
+      ],
+      "extraImages": [
+        "/troglody.png",
+        "/epicerie.png"
+      ],
+      "techStack": ["Comprendre", "BUT2"],
+      "_id": "65b3d92ed017f6b49c778bd7",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Agent IA",
+      "sequence": 6,
+      "image": {
+        "public_id": "agentia",
+        "url": "/agentia.png"
+      },
+      "description": "Ce projet individuel, mené au semestre 4 au sein d'une ressource de l'IUT, a permis de valider l'AC22.01 : Co-concevoir un produit ou un service (proposition de valeur, fonctionnalités...). La trace est une application web interactive fonctionnelle, développée en Python avec le framework Streamlit, intégrant un agent d'intelligence artificielle personnalisé. L'enjeu était de s'inscrire dans une démarche de développement fullstack pour répondre à un besoin d'automatisation ou d'interaction intelligente, en passant d'une idée conceptuelle à un outil numérique concret et innovant.",
+      "demarche": "Ma démarche a débuté par la définition d'une proposition de valeur claire afin de déterminer les fonctionnalités clés de l'IA, suivie d'une phase de prototypage où j'ai articulé le back-end (logique Python et API) avec un front-end ergonomique sous Streamlit pour garantir une expérience utilisateur fluide.",
+      "bilan": "Ce travail dresse un bilan très positif sur ma capacité à piloter un projet technique complexe de bout en bout.",
+      "analyseCritique": "L'analyse critique souligne toutefois que la phase de \"co-conception\" aurait pu être enrichie par des itérations avec des utilisateurs tests afin d'affiner encore plus précisément la pertinence des réponses de l'agent face à des besoins métiers spécifiques.",
+      "validationACList": [
+        {
+          "ac": "AC22.01",
+          "desc": "Co-concevoir un produit ou un service (proposition de valeur, fonctionnalités...)"
+        }
+      ],
+      "techStack": ["Concevoir", "BUT2"],
+      "_id": "65b3d923d017f6b49c778bc6",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Site vitrine - Stage",
+      "sequence": 5,
+      "image": {
+        "public_id": "stage",
+        "url": "/stage.png"
+      },
+      "description": "Ce projet individuel, réalisé en stage au semestre 4, m'a permis de valider les apprentissages AC22.04 (Optimisation du référencement), AC25.01 (Gestion de projet agile) et AC25.04 (Collaboration en organisation). La trace est un site vitrine fonctionnel en HTML/CSS/JS pour un créateur de parfums, incluant des visuels produits générés par IA pour compenser les contraintes de production. Le contexte était celui d'une commande client réelle marquée par une urgence forte et des consignes initiales parfois floues du maître de stage, ce qui a nécessité une adaptation constante pour livrer une solution en ligne rapidement.",
+      "demarche": "Ma démarche a consisté à appliquer une méthode itérative pour pallier le manque de clarté du cahier des charges, tout en me concentrant sur l'optimisation SEO technique (structure HTML, rapidité) et l'utilisation d'outils d'IA générative pour produire des visuels de qualité malgré l'absence de ressources graphiques sources.",
+      "bilan": "Le bilan est nuancé : si le site répond au besoin immédiat et au référencement, le design global a pâti du manque de direction initiale.",
+      "analyseCritique": "L'analyse critique montre cependant une grande maturité professionnelle, puisque j'ai maintenu une collaboration active avec le client pour entamer une refonte complète plus structurée, démontrant une véritable volonté d'amélioration continue.",
+      "validationACList": [
+        {
+          "ac": "AC22.04",
+          "desc": "Optimiser le référencement d’un site web, d’un produit ou d’un service"
+        },
+        {
+          "ac": "AC25.01",
+          "desc": "Gérer un projet avec une méthode d’amélioration continue par exemple une méthode agile"
+        },
+        {
+          "ac": "AC25.04",
+          "desc": "Collaborer au sein des organisations"
+        }
+      ],
+      "extraImages": [
+        "/stage3.png",
+        "/stage2.png"
+      ],
+      "techStack": ["Concevoir", "Entreprendre", "BUT2"],
+      "_id": "65b3d8fed017f6b49c778ba9",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Charte graphique",
+      "sequence": 4,
+      "image": {
+        "public_id": "chartegraphique",
+        "url": "/chartegraphique.png"
+      },
+      "description": "Ce projet individuel, réalisé au semestre 3 lors d'une SAÉ, m'a permis de valider l'AC23.03 : Créer et décliner une identité visuelle (charte graphique). La trace est un document de charte graphique conçu sur Canva, détaillant les choix chromatiques et typographiques destinés à une affiche de datavisualisation. Le contexte imposait une contrainte forte : définir une ambiance visuelle et une intention graphique claire uniquement par le biais de la couleur et de la police de caractères, sans utiliser d'illustrations ou de photographies.",
+      "demarche": "Ma démarche a reposé sur une étude de la symbolique des couleurs pour traduire les données de manière évocatrice, couplée à une réflexion sur la hiérarchie typographique (choix des graisses, des contrastes et de l'interlignage) afin de garantir la lisibilité et la structure de l'information.",
+      "bilan": "Ce travail dresse un bilan positif sur ma capacité à poser les bases d'une identité visuelle cohérente et sobre.",
+      "analyseCritique": "Toutefois, une analyse critique de la trace suggère que le projet aurait gagné en profondeur en incluant des exemples de déclinaisons sur différents supports (web, print, mobile) pour tester la robustesse des choix typographiques dans divers contextes d'affichage.",
+      "validationACList": [
+        {
+          "ac": "AC23.03",
+          "desc": "Créer et décliner une identité visuelle (charte graphique)"
+        }
+      ],
+      "extraImages": [
+        "/chartegraphique3.png",
+        "/chartegraphique2.png"
+      ],
+      "techStack": ["Exprimer", "BUT2"],
+      "_id": "65b3d734313a9b09a24a14a3",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Vidéo datavisualisation sur l'inflation",
+      "sequence": 3,
+      "image": {
+        "public_id": "dataviz",
+        "url": "/dataviz.png"
+      },
+      "description": "Ce projet individuel, mené au semestre 3 de en SAÉ, a permis de valider l'AC23.05 : Réaliser, composer et produire pour une communication plurimédia. La trace est une vidéo d'animation (motion design) finalisée, accompagnée de son storyboard préparatoire réalisé sur Canva. Le contexte demandait de vulgariser un sujet complexe et dense : l'inflation, en le transformant en un contenu audiovisuel dynamique, capable de capter l'attention tout en transmettant des données chiffrées précises.",
+      "demarche": "Ma démarche a débuté par la scénarisation visuelle sur Canva pour fixer le rythme de la narration, suivie d'une phase de production technique sur Adobe Premiere Pro où j'ai travaillé les transitions, l'animation des données et l'habillage sonore pour renforcer l'impact du message.",
+      "bilan": "Ce travail dresse un bilan très satisfaisant sur ma maîtrise de la chaîne de production vidéo, du script au montage final ;",
+      "analyseCritique": "l'analyse critique montre cependant que l'utilisation d'un logiciel de composition plus poussé (comme After Effects) aurait permis des animations de données encore plus fluides et une esthétique \"dataviz\" plus sophistiquée.",
+      "validationACList": [
+        {
+          "ac": "AC23.05",
+          "desc": "Réaliser, composer et produire pour une communication plurimédia"
+        }
+      ],
+      "techStack": ["Exprimer", "BUT2"],
+      "_id": "65b3d728313a9b09a24a1498",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Blog Laravel",
+      "sequence": 2,
+      "image": {
+        "public_id": "bloglaravel",
+        "url": "/bloglaravel.png"
+      },
+      "description": "Ce projet individuel, mené au semestre 4 en ressource à l'IUT, a permis de valider deux apprentissages critiques majeurs : l'AC24.02 (Mettre en place ou développer un back office) et l'AC24.06 (Configurer une solution d'hébergement adaptée). La trace est un blog dynamique complet développé avec le framework Laravel, intégrant un système de gestion de contenu (CMS) via le panel d'administration Filament. L'objectif était de concevoir une architecture web robuste, capable de séparer distinctement l'interface utilisateur (front-end) de la gestion administrative (back-end), tout en assurant la mise en ligne effective de la solution.",
+      "demarche": "Ma démarche a consisté à utiliser Tailwind CSS et Blade pour une interface moderne et responsive, tout en configurant Filament pour créer un backoffice sécurisé permettant la gestion des articles. J'ai ensuite finalisé le projet en paramétrant une solution d'hébergement pour rendre le blog accessible en ligne, répondant ainsi aux exigences techniques de déploiement.",
+      "bilan": "Ce travail dresse un bilan très positif sur ma montée en compétence en développement back-end et en administration de serveurs ;",
+      "analyseCritique": "l'analyse critique souligne toutefois que l'ajout d'un système de cache ou d'une gestion plus fine des permissions au sein du backoffice aurait permis d'optimiser davantage les performances et la sécurité pour une exploitation à plus grande échelle.",
+      "validationACList": [
+        {
+          "ac": "AC24.02",
+          "desc": "Mettre en place ou développer un back office"
+        },
+        {
+          "ac": "AC24.06",
+          "desc": "Configurer une solution d’hébergement adaptée aux besoins"
+        }
+      ],
+      "extraImages": [
+        "/bloglaravel2.png",
+        "/bloglaravel3.png",
+        "/bloglaravel4.png"
+      ],
+      "techStack": ["Développer", "BUT2"],
+      "_id": "65b3d719313a9b09a24a148f",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Glou : Application mobile",
+      "sequence": 1,
+      "image": {
+        "public_id": "glou",
+        "url": "/glou.png"
+      },
+      "description": "Ce projet personnel, réalisé en autonomie au cours de l’année 2026, m'a permis de valider les apprentissages AC34.01 (Développer à l'aide d'un framework côté client) et AC34.02 (Développer à l'aide d'un framework côté serveur). La trace est une application mobile iOS dédiée à la gestion de repas et de recettes, intégrant un système d'authentification sécurisé et une architecture serveur pour la gestion des données utilisateurs. L'objectif était de concevoir un produit fini destiné à un lancement monétisé sur l'App Store, offrant aux utilisateurs une interface native fluide pour répertorier leurs recettes et organiser leur planning alimentaire de manière professionnelle.",
+      "demarche": "Ma démarche a consisté à articuler deux piliers techniques : d'une part, l'utilisation d'un framework serveur pour piloter l'API et la sécurité des comptes ; d'autre part, le développement d'une interface mobile via un framework client iOS, en veillant à respecter les standards de design et de performance exigés par l'écosystème Apple.",
+      "bilan": "Le bilan de ce projet est extrêmement formateur, car il marque ma première incursion dans le développement mobile avec une ambition commerciale.",
+      "analyseCritique": "L'analyse critique souligne que le défi majeur a été de garantir une stabilité logicielle parfaite pour une première version publique ; la gestion des bugs critiques et l'optimisation des performances sous la pression d'un lancement monétisé ont constitué un apprentissage bien plus exigeant qu'un simple projet académique.",
+      "validationACList": [
+        {
+          "ac": "AC34.01",
+          "desc": "Développer à l’aide d’un framework de développement côté client"
+        },
+        {
+          "ac": "AC34.02",
+          "desc": "Développer à l’aide d’un framework de développement côté serveur"
+        }
+      ],
+      "extraImages": [
+        "/glou2.png"
+      ],
+      "techStack": ["Développer", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a1488",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Eco Tri VR",
+      "sequence": 0,
+      "image": {
+        "public_id": "ecotrivr",
+        "url": "/ecotrivr.png"
+      },
+      "description": "Ce projet en duo, réalisé au semestre 6, vise la validation de l’AC34.03 : Développer des dispositifs interactifs sophistiqués. La trace est un prototype de jeu en réalité virtuelle (VR) intitulé \"Eco-Tri\", développé sous le moteur Unity, dont l'objectif est de sensibiliser au tri sélectif à travers une immersion ludique dans un centre de tri virtuel. Le contexte est celui d'un développement en duo où l'enjeu est de créer une expérience interactive crédible, imposant une synchronisation étroite entre les assets 3D et la programmation des mécaniques de jeu pour garantir une immersion totale du joueur.",
+      "demarche": "Ma démarche au sein du groupe s'est concentrée sur la mise en place des interactions fondamentales : j'ai développé le système de reconnaissance des déchets et les mécaniques de saisie (grabbing) des objets en 3D. Ce travail a nécessité une gestion fine des \"tags\" et des collisions pour que le système identifie instantanément si le déchet correspond à la bonne poubelle, posant ainsi les bases techniques avant l'intégration de la logique de score.",
+      "bilan": "Le bilan de cette phase de développement est positif, démontrant ma capacité à coder des interactions spatiales complexes propres à la VR.",
+      "analyseCritique": "L'analyse critique souligne cependant que, le jeu étant encore en cours de production, le défi majeur reste l'optimisation des performances pour maintenir un framerate stable, ainsi que l'équilibrage de la difficulté qui ne pourra être affiné qu'une fois la boucle de gameplay (système de score et chronomètre) totalement finalisée.",
+      "validationACList": [
+        {
+          "ac": "AC34.03",
+          "desc": "Développer des dispositifs interactifs sophistiqués"
+        }
+      ],
+      "techStack": ["Développer", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a1499",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Grenadine",
+      "sequence": -1,
+      "image": {
+        "public_id": "grenadine_card",
+        "url": "/Grenadine Carte De Visite - 1.png"
+      },
+      "description": "Ce projet co-fondée avec ma partenaire, débutée au semestre 6 dans le cadre d'une substitution de stage, valide l'ensemble des AC \"Entreprendre\" à travers la création de mon agence multimédia. J'ai d'abord validé l'AC35.03 (Concevoir un projet d'entreprise) en posant les bases de notre structure : nous avons dû choisir un nom, créer notre identité visuelle et décider d'un statut juridique, tout en cherchant un ton qui nous ressemble pour communiquer avec nos futurs clients. Le développement du site de l'agence et de nos supports (cartes de visite, réseaux sociaux) a été l'occasion de maîtriser la qualité en projet multimédia (AC35.02), car nous devions prouver notre savoir-faire technique à travers nos propres outils avant de les proposer à d'autres.",
+      "demarche": "Pour cette première expérience, l'AC35.01 (Piloter un produit ou une équipe) s'est traduit par l'apprentissage de la gestion de projet à deux : il a fallu se répartir les rôles avec la co-fondatrice de Grenadine, fixer nos propres priorités entre le développement et la prospection, et prendre toutes les décisions stratégiques pour faire avancer l'agence. Enfin, pour obtenir le statut d’étudiant entrepreneur, Je me suis inscrit au dispositif Pépite en tant qu'Étudiant-Entrepreneur. J'ai dû défendre mon projet de manière convaincante (AC35.04) lors d'un passage devant un jury d'experts pour justifier la viabilité de notre agence, une expérience déterminante qui m'a appris à transformer une idée technique en un argumentaire commercial solide pour obtenir mon admission.",
+      "bilan": "Le bilan de ce lancement est très formateur, car il m'a fait sortir de ma zone de confort technique pour endosser une responsabilité globale.",
+      "analyseCritique": "L'analyse critique montre que le plus difficile dans cette première création est de rester organisé malgré l'absence de cadre scolaire, ce qui m'a forcé à de devenir beaucoup plus autonome dans mon travail.",
+      "validationACList": [
+        {
+          "ac": "AC35.01",
+          "desc": "Piloter un produit, un service ou une équipe"
+        },
+        {
+          "ac": "AC35.02",
+          "desc": "Maîtriser la qualité en projet Web ou multimédia"
+        },
+        {
+          "ac": "AC35.03",
+          "desc": "Concevoir un projet d’entreprise innovante en définissant le nom, l’identité, la forme juridique et le ton de la marque"
+        },
+        {
+          "ac": "AC35.04",
+          "desc": "Défendre un projet de manière convaincante"
+        }
+      ],
+      "extraImages": [
+        "/Grenadine Logo - MOODBOARD.png"
+      ],
+      "techStack": ["Entreprendre", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a149a",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Moka Barber",
+      "sequence": -2,
+      "image": {
+        "public_id": "Moka_logo_512x512",
+        "url": "/Moka_logo_512x512.png"
+      },
+      "description": "Ce projet professionnel, mené au cours du semestre 6 de l'année 2026, s'inscrit dans le cadre des activités de mon agence multimédia Grenadine. Réalisé en collaboration avec ma partenaire, il m'a permis de mobiliser concrètement les apprentissages liés à l'intégration technique, au développement via un CMS et à l'optimisation pour les moteurs de recherche. La trace est le site web vitrine fonctionnel du salon \"Moka Barber\", conçu pour dynamiser la visibilité en ligne d'un artisan local.",
+      "mission": "Le contexte exigeait une articulation fluide au sein de notre binôme : ma collègue a pris en charge la création de la charte graphique et la conception de la maquette, tandis que ma mission spécifique consistait à donner vie à cette intention visuelle à travers l'écosystème technique.",
+      "demarche": "Ma démarche a donc reposé sur l'utilisation du CMS WordPress pour traduire fidèlement la maquette statique en une plateforme interactive et fluide. J'ai configuré l'arborescence, intégré les contenus et structuré techniquement le site. En parallèle, j'ai piloté la stratégie de référencement naturel (SEO) local, en optimisant le balisage, les mots-clés et les performances techniques pour garantir que le salon ressorte efficacement sur les requêtes de sa zone géographique.",
+      "bilan": "Le bilan de ce travail valide ma capacité à intervenir efficacement comme développeur au sein d'une chaîne de production partagée.",
+      "analyseCritique": "L'analyse critique de l'exercice souligne l'importance cruciale d'une bonne communication interne lors de la phase de passation entre la maquette et l'intégration WordPress, afin de respecter scrupuleusement les contraintes ergonomiques et graphiques initiales.",
+      "validationACList": [
+        {
+          "ac": "AC34.01",
+          "desc": "Développer à l’aide d’un framework de développement côté client"
+        },
+        {
+          "ac": "AC34.05",
+          "desc": "Maitriser l'hébergement et le déploiement d'applications"
+        }
+      ],
+      "extraImages": [
+        "/mokahero.png",
+        "/mokaloc.png",
+        "/mokapic.png",
+        "/mokareview.png"
+      ],
+      "techStack": ["Développer", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a149b",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Posts Instagram Agence Grenadine",
+      "sequence": -3,
+      "image": {
+        "public_id": "Post_Qui_se_cache_derriere_agence_Grenadine",
+        "url": "/Post Qui se cache derrière l'agence Grenadine .png"
+      },
+      "description": "Ce projet professionnel, mené de manière autonome au cours du semestre 6 de l'année 2026, s'inscrit dans le cadre du lancement de mon agence multimédia Grenadine. Il m'a permis de valider les compétences AC35.02 (Maîtriser la qualité en projet multimédia) et AC35.03 (Définir le ton de la marque et son identité). La trace se compose d'une série de publications Instagram finalisées (carrousels, réels, posts fixes), accompagnée de la grille de planification éditoriale de l'agence.",
+      "mission": "Le contexte exigeait de construire de toutes pièces notre propre présence en ligne pour crédibiliser l'agence auprès de nos futurs clients. L'enjeu était de concevoir un contenu à la fois esthétique, informatif et aligné avec notre positionnement haut de gamme.",
+      "demarche": "Ma démarche a consisté à définir une ligne éditoriale claire et un calendrier de publication rigoureux. Je me suis chargé de la création graphique des posts en déclinant notre charte visuelle, ainsi que de la rédaction des accroches (copywriting). J'ai veillé à concevoir des visuels épurés et professionnels pour démontrer notre propre savoir-faire avant de le proposer à des professionnels.",
+      "bilan": "Le bilan de cette production est très positif, ayant permis de structurer durablement la communication de Grenadine et d'installer notre image de marque.",
+      "analyseCritique": "Sur un plan critique, l'exercice montre que la création de contenu pour les réseaux sociaux demande une régularité stricte ; une automatisation plus poussée des programmations aurait permis de gagner en efficacité pour libérer du temps sur la prospection commerciale.",
+      "validationACList": [
+        {
+          "ac": "AC35.02",
+          "desc": "Maîtriser la qualité en projet Web ou multimédia"
+        },
+        {
+          "ac": "AC35.03",
+          "desc": "Définir le ton de la marque et son identité"
+        }
+      ],
+      "extraImages": [
+        "/Post Quel est votre plus gros pépin digitale .png",
+        "/Post Digital, mais local..png"
+      ],
+      "techStack": ["Entreprendre", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a149c",
+      "enabled": true
+    },
+    {
+      "liveurl": "#",
+      "githuburl": "#",
+      "title": "Site web Grenadine",
+      "sequence": -4,
+      "image": {
+        "public_id": "Grenadine_Carte_De_Visite_1",
+        "url": "/Grenadine Carte De Visite - 1.png"
+      },
+      "description": "Réalisé en binôme au cours du semestre 6 de l'année 2026 dans le cadre de ma substitution de stage, ce projet d'intégration valide la compétence AC35.02 (Maîtriser la qualité en projet Web ou multimédia).  La trace se compose d'un ensemble de pages clés intégrées au site officiel de l'agence Grenadine : « Études de cas », « À propos », « Mag Grenadine », « Mentions légales » et la page personnalisée « Erreur 404 ».",
+      "mission": "Le contexte faisait l'objet d'une collaboration étroite et d'une répartition claire des rôles : ma partenaire s'est chargée du design global et des autres pages, tandis que ma mission consistait à configurer l'écosystème WordPress et à utiliser le constructeur Elementor pour donner vie à ses maquettes graphiques. L'enjeu était de livrer une interface totalement fonctionnelle, fluide et de qualité professionnelle.",
+      "demarche": "Ma démarche a consisté à prendre en charge la création et le paramétrage complet de ces cinq pages sur le CMS. Avec Elementor, j'ai reproduit fidèlement la structure visuelle de la page « Études de cas » pour valoriser nos réalisations et j'ai configuré l'architecture du « Mag » pour accueillir nos futurs articles. J'ai également veillé à l'accessibilité et à la conformité de la page « Mentions légales », tout en scénarisant la page « Erreur 404 » pour optimiser l'expérience utilisateur, même en cas de lien mort.",
+      "bilan": "Le bilan de cette intégration est très positif : le site de l'agence est fluide, responsive et prêt pour notre activité commerciale.",
+      "analyseCritique": "Sur un plan critique, l'exercice montre que l'utilisation intensive d'un constructeur comme Elementor demande une grande rigueur dans le paramétrage des styles globaux (polices, couleurs) dès le départ pour garantir une uniformité parfaite entre toutes les pages du site.",
+      "validationACList": [
+        {
+          "ac": "AC35.02",
+          "desc": "Maîtriser la qualité en projet Web ou multimédia"
+        }
+      ],
+      "extraImages": [
+        "/A Propos.png",
+        "/Error 404.png",
+        "/Etudes de cas.png",
+        "/Mag Grenadine.png",
+        "/Mentions Légales & RGPD.png"
+      ],
+      "techStack": ["Développer", "Entreprendre", "BUT3"],
+      "_id": "65b3d70d313a9b09a24a149d",
+      "enabled": true
+    }
+  ],
+  "social_handles": [
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/bilelk06/",
+      "image": {
+        "public_id": "1708718250873-3038n7.webp",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718250873-3038n7.webp"
+      },
+      "enabled": true,
+      "_id": "65b3ea4feb20546ae6d4641d"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bilelkemimech/",
+      "image": {
+        "public_id": "1708718263294-2lfj67.webp",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718263294-2lfj67.webp"
+      },
+      "enabled": true,
+      "_id": "65b3e99beb20546ae6d463c2"
+    },
+    {
+      "enabled": true,
+      "platform": "Twitter",
+      "url": "https://x.com/Bilelkm06",
+      "image": {
+        "public_id": "1708718328750-d4jsq.webp",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718328750-d4jsq.webp"
+      },
+      "_id": "65b3e47cb48589dfcae185bd"
+    },
+    {
+      "enabled": false,
+      "platform": "Facebook",
+      "url": "#",
+      "image": {
+        "public_id": "1708718346601-xldm.webp",
+        "url": "https://portfolio-image-store.s3.ap-south-1.amazonaws.com/1708718346601-xldm.webp"
+      },
+      "_id": "65b3e43cb48589dfcae1856c"
+    }
+  ]
+}
